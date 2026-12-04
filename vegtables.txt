@@ -1,8 +1,3 @@
 today vegatables
-<<<<<<< HEAD
-today tomoto 1kg = 50 
-=======
-today  potato 1kg = 20 
->>>>>>> potato
 today tomoto 1kg = 50 
 today  potato 1kg = 20 
